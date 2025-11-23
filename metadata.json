@@ -1,0 +1,5 @@
+{
+  "name": "Cifras MISSA",
+  "description": "App para músicos de missas e cultos com sincronização offline, transposição e gestão de repertório.",
+  "requestFramePermissions": []
+}
